@@ -1,6 +1,7 @@
 <!--
-  ODAY AL-NAQEEB | GitHub Profile README
-  Personal profile: https://github.com/Oday-Alnaqep-CS
+ 𝐄𝐧𝐠. 𝐎𝐝𝐚𝐲 𝐀𝐥-𝐍𝐚𝐪𝐞𝐞𝐛 | 𝐆𝐢𝐭𝐇𝐮𝐛 𝐏𝐫𝐨𝐟𝐢𝐥𝐞 𝐑𝐄𝐀𝐃𝐌𝐄
+
+Personal Profile:https://github.com/Oday-Alnaqep-CS
 
   Design direction:
   - Deep navy / slate visual identity
@@ -59,37 +60,37 @@
 
 ## 𝑵𝒂𝒗𝒊𝒈𝒂𝒕𝒊𝒐𝒏
 
-A quick guide to my profile
+Explore the sections below — each badge is a clickable navigation button.
 
 </div>
 
-<table>
+<table align="center">
   <tr>
     <td align="center" width="25%">
-      <a href="#about-me">👨‍💻<br/><b>About Me</b></a>
+      <a href="#about-me"><img src="https://img.shields.io/badge/%F0%9F%91%A8%E2%80%8D%F0%9F%92%BB-ABOUT_ME-263B55?style=for-the-badge&labelColor=161B22" alt="About Me"/></a>
     </td>
     <td align="center" width="25%">
-      <a href="#technical-stack">🧰<br/><b>Technical Stack</b></a>
+      <a href="#technical-stack"><img src="https://img.shields.io/badge/%F0%9F%A7%B0-TECHNICAL_STACK-263B55?style=for-the-badge&labelColor=161B22" alt="Technical Stack"/></a>
     </td>
     <td align="center" width="25%">
-      <a href="#engineering-foundations">🏗️<br/><b>Engineering</b></a>
+      <a href="#engineering-foundations"><img src="https://img.shields.io/badge/%F0%9F%8F%97%EF%B8%8F-ENGINEERING-263B55?style=for-the-badge&labelColor=161B22" alt="Engineering"/></a>
     </td>
     <td align="center" width="25%">
-      <a href="#featured-projects">🚀<br/><b>Projects</b></a>
+      <a href="#featured-projects"><img src="https://img.shields.io/badge/%F0%9F%9A%80-PROJECTS-263B55?style=for-the-badge&labelColor=161B22" alt="Projects"/></a>
     </td>
   </tr>
   <tr>
-    <td align="center">
-      <a href="#development-journey">🧭<br/><b>Journey</b></a>
+    <td align="center" width="25%">
+      <a href="#development-journey"><img src="https://img.shields.io/badge/%F0%9F%A7%AD-JOURNEY-263B55?style=for-the-badge&labelColor=161B22" alt="Journey"/></a>
     </td>
-    <td align="center">
-      <a href="#development-focus">🎯<br/><b>Focus</b></a>
+    <td align="center" width="25%">
+      <a href="#development-focus"><img src="https://img.shields.io/badge/%F0%9F%8E%AF-FOCUS-263B55?style=for-the-badge&labelColor=161B22" alt="Focus"/></a>
     </td>
-    <td align="center">
-      <a href="#learning-philosophy">📚<br/><b>Philosophy</b></a>
+    <td align="center" width="25%">
+      <a href="#learning-philosophy"><img src="https://img.shields.io/badge/%F0%9F%93%9A-PHILOSOPHY-263B55?style=for-the-badge&labelColor=161B22" alt="Philosophy"/></a>
     </td>
-    <td align="center">
-      <a href="#lets-connect">🤝<br/><b>Contact</b></a>
+    <td align="center" width="25%">
+      <a href="#lets-connect"><img src="https://img.shields.io/badge/%E2%9C%89%EF%B8%8F-CONTACT-263B55?style=for-the-badge&labelColor=161B22" alt="Contact"/></a>
     </td>
   </tr>
 </table>
